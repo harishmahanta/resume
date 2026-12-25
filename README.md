@@ -1,2 +1,3 @@
-# resume
-Harish Mahanta data engineer resume
+# Harish Mahanta Resume
+
+Data engineer resume: https://harishmahanta.github.io/resume/
